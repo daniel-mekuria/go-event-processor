@@ -1,0 +1,10 @@
+kafka:
+  brokers:
+    - "127.0.0.1:9092"
+  consumer:
+    groupId: "sample-consumer"
+    topic: "exception"
+    deadLetterTopic: "deadletter"
+    concurrency: 1
+    cron: "*/1 * * * *"
+    duration: 20s
